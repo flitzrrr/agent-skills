@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-23T20:45:30.045Z",
-  "total": 662,
+  "generated": "2026-11-30T20:40:54.375Z",
+  "total": 665,
   "skills": [
     {
       "name": "ab-testing",
@@ -418,6 +418,11 @@
       "description": "Build, debug, or review Cloudflare Agents SDK applications using the agents package."
     },
     {
+      "name": "cloudflare-artifacts",
+      "source": "cloudflare",
+      "description": "Build, debug, or review code that uses Cloudflare Artifacts, Git-compatible versioned storage, from Workers, the REST API, or Git clients."
+    },
+    {
       "name": "cloudflare-basin",
       "source": "cloudflare",
       "description": "Build and troubleshoot Cloudflare Basin analytics workflows with Basin Pipelines, Basin Catalog, and Basin SQL."
@@ -456,6 +461,11 @@
       "name": "cloudflare-durable-objects",
       "source": "cloudflare",
       "description": "Build, debug, or review Cloudflare Durable Objects code for persistent state and coordination."
+    },
+    {
+      "name": "cloudflare-flagship",
+      "source": "cloudflare",
+      "description": "Build, debug, or review code that uses Cloudflare Flagship feature flags from Workers, OpenFeature SDKs, the evaluation API, or Wrangler."
     },
     {
       "name": "cloudflare-frameworks-on-cloudflare",
@@ -615,7 +625,7 @@
     {
       "name": "expo-eas-observe",
       "source": "expo",
-      "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (AppMetricsRoot/ObserveRoot HOC, markInteractive and ObserveInte..."
+      "description": "Use for anything related to EAS Observe - adding `expo-observe` to an Expo project (ObserveRoot/AppMetricsRoot, markInteractive, useObserve, Observ..."
     },
     {
       "name": "expo-eas-simulator",
@@ -676,6 +686,11 @@
       "name": "expo-expo-examples",
       "source": "expo",
       "description": "Expo's official example projects - the expo/examples repo of ~70 `with-*` integrations (Stripe, Clerk, Supabase, OpenAI, maps, Reanimated, SQLite, ..."
+    },
+    {
+      "name": "expo-expo-mascot",
+      "source": "expo",
+      "description": "Create a customizable 2D mascot for an Expo app."
     },
     {
       "name": "expo-expo-migrate-module",
