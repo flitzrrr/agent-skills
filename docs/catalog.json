@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T21:50:41.251Z",
-  "total": 665,
+  "generated": "2026-12-07T21:14:18.754Z",
+  "total": 659,
   "skills": [
     {
       "name": "ab-testing",
@@ -723,11 +723,6 @@
       "description": "Navigation and routing for Expo Router."
     },
     {
-      "name": "expo-expo-skill-eval",
-      "source": "expo",
-      "description": "Evaluate Expo skills in this repo end-to-end - trigger accuracy, generated code quality, and runtime screenshots on iOS simulator and Android emula..."
-    },
-    {
       "name": "expo-expo-ui",
       "source": "expo",
       "description": "Build native UI with the @expo/ui package: real SwiftUI on iOS and Jetpack Compose on Android."
@@ -941,31 +936,6 @@
       "name": "influencer-marketing",
       "source": "influencer",
       "description": "When the user wants creator, influencer, or ambassador partnerships, or asks which creators fit, what to pay, which rights to buy, or whether a spo..."
-    },
-    {
-      "name": "JackyST0-api-doc-generator",
-      "source": "JackyST0",
-      "description": "Generate API documentation from source code, supporting REST APIs, GraphQL, and various documentation formats."
-    },
-    {
-      "name": "JackyST0-code-review",
-      "source": "JackyST0",
-      "description": "Smart code review skill that helps review code quality, identify potential issues, and provide improvement suggestions."
-    },
-    {
-      "name": "JackyST0-debug-helper",
-      "source": "JackyST0",
-      "description": "Help debug code by analyzing error messages, identifying root causes, and providing fix suggestions."
-    },
-    {
-      "name": "JackyST0-git-commit",
-      "source": "JackyST0",
-      "description": "Git commit message generator that creates conventional commit messages based on code changes."
-    },
-    {
-      "name": "JackyST0-unit-test-generator",
-      "source": "JackyST0",
-      "description": "Automatically generate unit tests based on source code, supporting multiple languages and testing frameworks."
     },
     {
       "name": "launch",
@@ -2775,7 +2745,7 @@
     {
       "name": "stripe-stripe-projects",
       "source": "stripe",
-      "description": "Use when the user wants to provision infrastructure or third-party services using Stripe Projects."
+      "description": "Use when the user wants to provision infrastructure or third-party services through Stripe MCP or the Stripe CLI."
     },
     {
       "name": "supabase-supabase",
