@@ -64,3 +64,6 @@
 [submodule "vendor/SnailSploit-Claude-Red"]
 	path = vendor/SnailSploit-Claude-Red
 	url = https://github.com/SnailSploit/Claude-Red.git
+[submodule "vendor/apify-agent-skills"]
+	path = vendor/apify-agent-skills
+	url = https://github.com/apify/agent-skills.git
