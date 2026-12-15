@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-15T04:17:09.685Z",
-  "total": 662,
+  "generated": "2026-12-15T05:57:38.251Z",
+  "total": 670,
   "skills": [
     {
       "name": "ab-testing",
@@ -256,6 +256,46 @@
       "name": "anthropic-xlsx",
       "source": "anthropic",
       "description": "Use this skill any time a spreadsheet file is the primary input or output."
+    },
+    {
+      "name": "apify-apify-actor-development",
+      "source": "apify",
+      "description": "Create, modify, debug, and deploy Apify Actors, and write their input and output schemas."
+    },
+    {
+      "name": "apify-apify-actor-runtime",
+      "source": "apify",
+      "description": "Test and develop Apify Actors on a local Actor runtime instead of the Apify platform - install it via the Apify CLI, then load its version-matched ..."
+    },
+    {
+      "name": "apify-apify-actorization",
+      "source": "apify",
+      "description": "Convert existing projects into Apify Actors - serverless cloud programs."
+    },
+    {
+      "name": "apify-apify-api-to-server-actor",
+      "source": "apify",
+      "description": "Turn an existing HTTP API into an Apify Server Actor that works as a thin, pay-per-call wrapper around it, so a company can sell its API on Apify S..."
+    },
+    {
+      "name": "apify-apify-fix-git-connection",
+      "source": "apify",
+      "description": "Repair an Apify Actor's broken Git connection - pushes to GitHub that no longer start a build, builds that fail to clone the repository, or a GitHu..."
+    },
+    {
+      "name": "apify-apify-generate-output-schema",
+      "source": "apify",
+      "description": "Deprecated."
+    },
+    {
+      "name": "apify-apify-integration-development",
+      "source": "apify",
+      "description": "Design and build an official Apify integration for a company's product - workflow-automation apps (Zapier/n8n-style), AI agent plugins (coding-agen..."
+    },
+    {
+      "name": "apify-apify-ultimate-scraper",
+      "source": "apify",
+      "description": "Universal AI-powered web scraper for any platform."
     },
     {
       "name": "aso",
