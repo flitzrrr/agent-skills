@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-07T22:20:08.624Z",
-  "total": 659,
+  "generated": "2026-12-15T04:17:09.685Z",
+  "total": 662,
   "skills": [
     {
       "name": "ab-testing",
@@ -430,7 +430,7 @@
     {
       "name": "cloudflare-cf-cli",
       "source": "cloudflare",
-      "description": "Cloudflare's official cf CLI (beta) for the public Cloudflare API and Workers projects."
+      "description": "Cloudflare's official cf CLI (1.0, generally available) — the recommended default CLI for all new and existing Cloudflare projects."
     },
     {
       "name": "cloudflare-cloudflare",
@@ -488,6 +488,11 @@
       "description": "Build, migrate, and deploy Next.js apps on Cloudflare Workers with vinext."
     },
     {
+      "name": "cloudflare-programmable-flow-protection",
+      "source": "cloudflare",
+      "description": "Write, verify, test, debug, review, or deploy Cloudflare Programmable Flow Protection (PFP) programs, C compiled to eBPF that passes or drops UDP p..."
+    },
+    {
       "name": "cloudflare-sandbox-migrate-to-next",
       "source": "cloudflare",
       "description": "Migrate Cloudflare Sandbox apps from stable @cloudflare/sandbox to @cloudflare/sandbox@next (SDK 1.0 preview)."
@@ -530,7 +535,7 @@
     {
       "name": "cloudflare-wrangler",
       "source": "cloudflare",
-      "description": "Run or troubleshoot Wrangler CLI commands in projects that have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including local development..."
+      "description": "Run or troubleshoot Wrangler CLI commands in existing projects that still have a wrangler.jsonc, wrangler.json, or wrangler.toml file, including lo..."
     },
     {
       "name": "co-marketing",
@@ -630,7 +635,7 @@
     {
       "name": "expo-eas-simulator",
       "source": "expo",
-      "description": "Run and control a user's app on a remote iOS/Android simulator with Expo Simulators (also called EAS Simulator)."
+      "description": "Run, control, and inspect apps on remote iOS simulators or Android emulators with Expo Simulators (EAS Simulator)."
     },
     {
       "name": "expo-eas-update",
@@ -2223,6 +2228,11 @@
       "description": "Creates, optimizes, and iteratively refines agent prompts, system prompts, developer prompts, and reusable prompt templates."
     },
     {
+      "name": "sentry-review-loop",
+      "source": "sentry",
+      "description": "Use when asked to loop on adversarially reviewing something."
+    },
+    {
       "name": "sentry-secret-serialization",
       "source": "sentry",
       "description": "'Finds secrets, tokens, passwords, and API keys that can leak through generated serialization: Python dataclass repr and asdict, attrs, pydantic mo..."
@@ -2996,6 +3006,11 @@
       "name": "tob-mermaid-to-proverif",
       "source": "tob",
       "description": "Translates Mermaid sequenceDiagrams describing cryptographic protocols into ProVerif formal verification models (.pv files)."
+    },
+    {
+      "name": "tob-migrate-orjson-to-meteorjson",
+      "source": "tob",
+      "description": "Migrates direct Python uses of orjson to meteorjson and identifies packages that still require orjson."
     },
     {
       "name": "tob-modern-cpp",
